@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Chatbot Tư Vấn Phòng Trọ</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+
+        <div class="chat-header">
+            <h2>🏠 Chatbot Tư Vấn Phòng Trọ</h2>
+            <p>Hỗ trợ tìm kiếm và tư vấn phòng trọ</p>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+
+            <div class="message bot">
+                Xin chào! Tôi là trợ lý tư vấn phòng trọ.
+                Bạn muốn tìm phòng như thế nào?
+            </div>
+
+        </div>
+
+        <form class="chat-input" id="chatForm">
+
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Nhập câu hỏi của bạn..."
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit">Gửi</button>
+
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
